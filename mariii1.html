@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html lang="pt-br"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Calculadora de Média</title> 
+<link rel="stylesheet" href="css/style.css"> 
+</head> 
+<body> 
+    <div class="container"> 
+        <h1>MÉDIA FINAL</h1> 
+        <div class="notas"> 
+            <p>Insira suas notas abaixo:</p> 
+            
+            <p>
+            <label>Nota 1:</label>
+            <input type="number" id="nota1" min="0" max="10" placeholder="Nota 1">
+            </p>
+            
+            <p>
+            <label>Nota 2:</label>
+            <input type="number" id="nota2" min="0" max="10" placeholder="Nota 2">
+            </p>
+            
+            <p>
+            <label>Nota 3:</label>
+            <input type="number" id="nota3" min="0" max="10" placeholder="Nota 3">
+            </p>
+            
+            <p>
+            <label>Nota 4:</label>
+            <input type="number" id="nota4" min="0" max="10" placeholder="Nota 4">
+            </p>
+            
+            <p>
+            <label>Nota 5:</label>
+            <input type="number" id="nota5" min="0" max="10" placeholder="Nota 5">
+            
+            </p>
+           
+            <button onclick="calcular()">Calcular Média</button>
+            
+            <h3>RESULTADO:</h3> 
+            <p id="resultado"></p> 
+
+        </div> 
+        <footer>© MariKiekow</footer> 
+    </div>
+
+   <script src="js/script.js"></script>
+
+</body>
+</html>
